@@ -1,5 +1,5 @@
 # PFL
-基于 [https://github.com/TsingZ0/PFLlib.git] 的微小修改版，原项目遵循 MIT License。本人仅对代码进行了简要修改，主要用于个人学习。
+基于 [https://github.com/TsingZ0/PFLlib.git] 的微小修改版。本人仅对代码进行了简要修改，主要用于个人学习。
 
 。 
 
